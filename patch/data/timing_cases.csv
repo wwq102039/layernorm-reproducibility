@@ -1,0 +1,11 @@
+case,model,source_id,subset,batch,layer,rows,width,dtype,truth,expected_calls,expected_single,expected_adaptive,expected_always
+0,ViT,3,endpoints,0,encoder.layers.encoder_layer_0.ln_1,197,768,bfloat16,wide,1,wide,wide,wide
+1,ViT,6,endpoints,0,encoder.layers.encoder_layer_0.ln_1,197,768,float16,wide,1,wide,wide,wide
+2,ViT,194,endpoints,0,encoder.ln,197,768,bfloat16,wide,1,wide,wide,wide
+3,ViT,198,endpoints,0,encoder.ln,197,768,float16,wide,1,wide,wide,wide
+4,ViT,5,trigger,0,encoder.layers.encoder_layer_0.ln_1,197,768,float16,M,2,low,low,low
+5,ConvNeXt,3,endpoints,0,features.0.1,3136,96,bfloat16,wide,1,wide,wide,wide
+6,ConvNeXt,6,endpoints,0,features.0.1,3136,96,float16,wide,1,wide,wide,wide
+7,ConvNeXt,176,endpoints,0,classifier.0,1,768,bfloat16,wide,1,wide,wide,wide
+8,ConvNeXt,181,endpoints,0,classifier.0,1,768,float16,wide,1,wide,wide,wide
+9,ConvNeXt,342,trigger,1,features.7.0.block.2,49,768,float16,R,2,R,R,R

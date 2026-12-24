@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the verification scripts or results."
+type: software
+title: "LayerNorm backward diagnostics and reproducibility materials"
+authors:
+  - name: "wwq102039"
+    website: "https://github.com/wwq102039"
+version: "1.0.0"
+date-released: 2026-12-24
+repository-code: "https://github.com/wwq102039/layernorm-reproducibility"
+url: "https://github.com/wwq102039/layernorm-reproducibility/releases/tag/v1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - LayerNorm
+  - mixed precision
+  - numerical reproducibility
+  - PyTorch

@@ -1,0 +1,56 @@
+{
+  "4050": {
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "sm": [
+      8,
+      9
+    ],
+    "python": "3.10.19",
+    "system": "Windows",
+    "driver": "610.91",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "seed": 122218,
+    "tf32": false,
+    "cases_sha256": "4a5db4782cc0d2005b05e2b8eafa84db5d5fff916f5a6f52bd7146636ca65ea8",
+    "summary": {
+      "n": 15360,
+      "single_miss": 88,
+      "adaptive_miss": 32,
+      "extra": 212,
+      "abstain": 4,
+      "repeat_fail": 0,
+      "auto_fail": 0
+    },
+    "quick_csv_sha256": "99364aadc056af978692a0fbd82020c0126e4ffb7d9e32607912182cb14dfff0",
+    "quick_rows": 384
+  },
+  "5060": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "sm": [
+      12,
+      0
+    ],
+    "python": "3.12.13",
+    "system": "Windows",
+    "driver": "591.91",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "numpy": "2.2.6",
+    "seed": 122218,
+    "tf32": false,
+    "cases_sha256": "4a5db4782cc0d2005b05e2b8eafa84db5d5fff916f5a6f52bd7146636ca65ea8",
+    "summary": {
+      "n": 15360,
+      "single_miss": 88,
+      "adaptive_miss": 32,
+      "extra": 212,
+      "abstain": 4,
+      "repeat_fail": 0,
+      "auto_fail": 0
+    },
+    "quick_csv_sha256": "99364aadc056af978692a0fbd82020c0126e4ffb7d9e32607912182cb14dfff0",
+    "quick_rows": 384
+  }
+}
