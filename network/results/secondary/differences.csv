@@ -1,0 +1,15 @@
+table,model,image,dtype,arm,layer,fields
+net,ViT,23,fp16,clean,,image_grad grad_clean_l2
+net,ViT,23,fp16,first,,grad_changed_words grad_delta_l2 grad_clean_l2
+net,ViT,23,fp16,middle,,grad_changed_words grad_delta_l2 grad_clean_l2
+net,ViT,23,fp16,last,,grad_changed_words grad_delta_l2 grad_clean_l2
+net,ViT,23,fp16,rotate,,grad_changed_words grad_delta_l2 grad_clean_l2
+net,ViT,36,fp16,first,,image_grad grad_changed_words grad_delta_l2
+layers,ViT,23,fp16,clean,0,ratio s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,23,fp16,clean,1,ratio d_wide s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,23,fp16,clean,2,ratio d_wide s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,23,fp16,clean,3,d_wide s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,23,fp16,clean,4,d_wide s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,36,fp16,first,0,ratio d_wide s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,36,fp16,first,1,d_wide s_wide d_R s_R d_M s_M d_low s_low
+layers,ViT,36,fp16,first,2,d_wide s_wide d_R s_R d_M s_M d_low s_low

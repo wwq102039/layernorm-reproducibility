@@ -25,3 +25,20 @@ traces/
 local/
 .DS_Store
 Thumbs.db
+
+# Only the archived numerical results and figure exports are public.
+!/training/实验/v27_DeiT收敛_01/270[1-8].npz
+!/training/实验/v27_DeiT收敛_01/split.npz
+!/training/pilot/short/outputs.npz
+!/training/pilot/timing/order.npy
+!/graphdata/fig[1-9].png
+!/case/results/fig1.png
+!/network/figures/fig[89].png
+!/network/figures/gradient.png
+!/training/结果/fig14.png
+!/training/结果/transitions.png
+/training/框架/public_liger/
+/training/框架/public_vit/
+/training/复算/
+/case_output/
+/rebuilt/

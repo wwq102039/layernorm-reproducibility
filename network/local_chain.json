@@ -1,0 +1,65 @@
+{
+  "sample": {
+    "checked_files": 3,
+    "sha256_index": "d3571479918c877a756e227ab43b885d399e2d47d13fc635a42eae5f7caecd8d"
+  },
+  "prior": {
+    "checked_files": 12,
+    "sha256_index": "0bff4c30f2dc769d9cbfb97b959eb9c0b39d06fce585a39ffd996384e3471496",
+    "segments": 4,
+    "rows": {
+      "net": 16,
+      "layers": 384
+    }
+  },
+  "main": {
+    "checked_files": 404,
+    "sha256_index": "85990c007f6cef9cc8bbb098fe72e19019bb065565e2dabe31c580bdc1bee654",
+    "segments": 200,
+    "rows": {
+      "net": 1000,
+      "layers": 24000
+    }
+  },
+  "rerun": {
+    "checked_files": 404,
+    "sha256_index": "eade3c7b55aea37c962ce227b4e8a93aa9e7c56511a7017075a58a51e5af629f",
+    "segments": 200,
+    "rows": {
+      "net": 1000,
+      "layers": 24000
+    }
+  },
+  "mix": {
+    "checked_files": 407,
+    "sha256_index": "e5b3a2b67fd227f86d294d873ab1eb36ee11beac2152436c2accdbefbb85b0b0",
+    "segments": 200,
+    "rows": {
+      "net": 1600,
+      "layers": 38400,
+      "controls": 200,
+      "control_layers": 4800
+    }
+  },
+  "normal": {
+    "checked_files": 4,
+    "sha256_index": "a531952b40237b92edd00380bf829b5253ef0077f57078c3a2fa2df1fe1590fd"
+  },
+  "det": {
+    "checked_files": 4,
+    "sha256_index": "7bf26f9a5e7fc262b322c6e68b7ddcad22d3bc21f35dcb87098ae5fee8a3c4cc"
+  },
+  "stats": {
+    "checked_files": 10,
+    "sha256_index": "96ac3bc10e766827b536615f3e26973858c8d18f1920bc20182692319ad96c88"
+  },
+  "impact": {
+    "checked_files": 5,
+    "sha256_index": "cf627d676008960875c7369e6b41a0aeff6b5b6e35d37662046edbb6c9cce947"
+  },
+  "history": {
+    "previous": 588,
+    "new": 100,
+    "distinct_per_key": 688
+  }
+}

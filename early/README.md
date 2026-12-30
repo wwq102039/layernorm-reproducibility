@@ -22,7 +22,7 @@ If you have the official `imagenette2-320.tgz` archive, you can match its member
 python early/locate_images.py /path/to/imagenette2-320.tgz
 ```
 
-The checker matches filenames by their prefixed SHA-256 values and checks file bytes. It does not re-run decoding or transforms. The study used torchvision 0.24.1 and the standard transforms for `ViT_B_16_Weights.IMAGENET1K_V1` and `ConvNeXt_Tiny_Weights.IMAGENET1K_V1`. Their respective resize sizes were 256 and 236, followed by a center crop to 224. Images were grouped by class, sorted using a panel-specific hash and allocated alternately after excluding earlier images. The historical exclusion lists and pretrained weights are outside this release.
+As of v1.1.0 the checker also loads [100 panel D rows](../network/data/sample/images.csv), for 300 distinct images across A–D. The member prefix for D is `v25/D/122929/`. The checker matches filenames by their prefixed SHA-256 values and checks file bytes. It does not re-run decoding or transforms. The study used torchvision 0.24.1 and the standard transforms for `ViT_B_16_Weights.IMAGENET1K_V1` and `ConvNeXt_Tiny_Weights.IMAGENET1K_V1`. Their respective resize sizes were 256 and 236, followed by a center crop to 224. Images were grouped by class, sorted using a panel-specific hash and allocated alternately after excluding earlier images. The historical exclusion lists and pretrained weights are outside this release.
 
 ## Figure 1 and the stability criterion
 

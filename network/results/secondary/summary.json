@@ -1,0 +1,279 @@
+{
+  "replay": {
+    "original": {
+      "status": "PASS",
+      "images": 100,
+      "runs": 1000,
+      "layers": 24000,
+      "denominators": {
+        "clean": 200,
+        "rollback": 800,
+        "paired": 400
+      },
+      "calls": {
+        "first": 24000,
+        "adaptive_probes": 353,
+        "additional_conflict_probes": 41,
+        "total": 24394
+      },
+      "compared_to_clean": {
+        "same_logits": 800,
+        "same_loss": 800,
+        "changed_image_grad": 799
+      },
+      "methods": {
+        "dx": {
+          "clean_pass": 149,
+          "clean_false_alarm": 26,
+          "clean_abstain": 31,
+          "located": 606,
+          "target_not_flagged": 24,
+          "non_target_alarm": 88,
+          "rollback_abstain": 126,
+          "located_and_exact": 605,
+          "both_formats_located": 256,
+          "additional_calls": 0
+        },
+        "joint": {
+          "clean_pass": 175,
+          "clean_false_alarm": 20,
+          "clean_abstain": 7,
+          "located": 709,
+          "target_not_flagged": 5,
+          "non_target_alarm": 68,
+          "rollback_abstain": 28,
+          "located_and_exact": 707,
+          "both_formats_located": 316,
+          "additional_calls": 0
+        },
+        "pair": {
+          "clean_pass": 200,
+          "clean_false_alarm": 0,
+          "clean_abstain": 0,
+          "located": 800,
+          "target_not_flagged": 0,
+          "non_target_alarm": 0,
+          "rollback_abstain": 0,
+          "located_and_exact": 800,
+          "both_formats_located": 400,
+          "additional_calls": 0
+        },
+        "adaptive": {
+          "clean_pass": 194,
+          "clean_false_alarm": 4,
+          "clean_abstain": 2,
+          "located": 775,
+          "target_not_flagged": 1,
+          "non_target_alarm": 18,
+          "rollback_abstain": 7,
+          "located_and_exact": 774,
+          "both_formats_located": 375,
+          "additional_calls": 353
+        },
+        "conflict": {
+          "clean_pass": 196,
+          "clean_false_alarm": 2,
+          "clean_abstain": 2,
+          "located": 788,
+          "target_not_flagged": 1,
+          "non_target_alarm": 5,
+          "rollback_abstain": 7,
+          "located_and_exact": 788,
+          "both_formats_located": 388,
+          "additional_calls": 394
+        },
+        "tie_probe": {
+          "clean_pass": 178,
+          "clean_false_alarm": 20,
+          "clean_abstain": 2,
+          "located": 725,
+          "target_not_flagged": 1,
+          "non_target_alarm": 68,
+          "rollback_abstain": 7,
+          "located_and_exact": 723,
+          "both_formats_located": 326,
+          "additional_calls": 35
+        },
+        "tolerance": {
+          "clean_pass": 200,
+          "clean_false_alarm": 0,
+          "clean_abstain": 0,
+          "located": 355,
+          "target_not_flagged": 445,
+          "non_target_alarm": 0,
+          "rollback_abstain": 0,
+          "both_formats_located": 100,
+          "additional_calls": 0
+        }
+      },
+      "note": "Error categories may overlap. PASS refers to replay and coverage checks only."
+    },
+    "repeat": {
+      "status": "PASS",
+      "images": 100,
+      "runs": 1000,
+      "layers": 24000,
+      "denominators": {
+        "clean": 200,
+        "rollback": 800,
+        "paired": 400
+      },
+      "calls": {
+        "first": 24000,
+        "adaptive_probes": 353,
+        "additional_conflict_probes": 41,
+        "total": 24394
+      },
+      "compared_to_clean": {
+        "same_logits": 800,
+        "same_loss": 800,
+        "changed_image_grad": 799
+      },
+      "methods": {
+        "dx": {
+          "clean_pass": 149,
+          "clean_false_alarm": 26,
+          "clean_abstain": 31,
+          "located": 606,
+          "target_not_flagged": 24,
+          "non_target_alarm": 88,
+          "rollback_abstain": 126,
+          "located_and_exact": 605,
+          "both_formats_located": 256,
+          "additional_calls": 0
+        },
+        "joint": {
+          "clean_pass": 175,
+          "clean_false_alarm": 20,
+          "clean_abstain": 7,
+          "located": 709,
+          "target_not_flagged": 5,
+          "non_target_alarm": 68,
+          "rollback_abstain": 28,
+          "located_and_exact": 707,
+          "both_formats_located": 316,
+          "additional_calls": 0
+        },
+        "pair": {
+          "clean_pass": 200,
+          "clean_false_alarm": 0,
+          "clean_abstain": 0,
+          "located": 800,
+          "target_not_flagged": 0,
+          "non_target_alarm": 0,
+          "rollback_abstain": 0,
+          "located_and_exact": 800,
+          "both_formats_located": 400,
+          "additional_calls": 0
+        },
+        "adaptive": {
+          "clean_pass": 194,
+          "clean_false_alarm": 4,
+          "clean_abstain": 2,
+          "located": 775,
+          "target_not_flagged": 1,
+          "non_target_alarm": 18,
+          "rollback_abstain": 7,
+          "located_and_exact": 774,
+          "both_formats_located": 375,
+          "additional_calls": 353
+        },
+        "conflict": {
+          "clean_pass": 196,
+          "clean_false_alarm": 2,
+          "clean_abstain": 2,
+          "located": 788,
+          "target_not_flagged": 1,
+          "non_target_alarm": 5,
+          "rollback_abstain": 7,
+          "located_and_exact": 788,
+          "both_formats_located": 388,
+          "additional_calls": 394
+        },
+        "tie_probe": {
+          "clean_pass": 178,
+          "clean_false_alarm": 20,
+          "clean_abstain": 2,
+          "located": 725,
+          "target_not_flagged": 1,
+          "non_target_alarm": 68,
+          "rollback_abstain": 7,
+          "located_and_exact": 723,
+          "both_formats_located": 326,
+          "additional_calls": 35
+        },
+        "tolerance": {
+          "clean_pass": 200,
+          "clean_false_alarm": 0,
+          "clean_abstain": 0,
+          "located": 355,
+          "target_not_flagged": 445,
+          "non_target_alarm": 0,
+          "rollback_abstain": 0,
+          "both_formats_located": 100,
+          "additional_calls": 0
+        }
+      },
+      "note": "Error categories may overlap. PASS refers to replay and coverage checks only."
+    },
+    "summary_equal": true,
+    "net": {
+      "rows_changed": 6,
+      "fields": {
+        "grad_changed_words": 5,
+        "grad_clean_l2": 5,
+        "grad_delta_l2": 5,
+        "image_grad": 2
+      }
+    },
+    "layers": {
+      "rows_changed": 8,
+      "fields": {
+        "d_M": 8,
+        "d_R": 8,
+        "d_low": 8,
+        "d_wide": 7,
+        "ratio": 4,
+        "s_M": 8,
+        "s_R": 8,
+        "s_low": 8,
+        "s_wide": 8
+      }
+    }
+  },
+  "mixed": {
+    "control_differences": {
+      "logits": 0,
+      "loss": 0,
+      "image_grad": 0
+    },
+    "clean_pass": {
+      "dx": 149,
+      "joint": 175,
+      "pair": 200,
+      "adaptive": 194,
+      "conflict": 196,
+      "tie_probe": 178,
+      "tolerance": 200
+    },
+    "interventions": 1600,
+    "layers": 38400,
+    "exception": {
+      "x": 0,
+      "upstream": 0,
+      "weight": 0,
+      "bias": 0,
+      "mean": 1,
+      "rstd": 1,
+      "dx": 1,
+      "dg": 24,
+      "db": 0,
+      "probe_dx": 1,
+      "probe_dg": 16,
+      "probe_db": 0,
+      "logits": 0,
+      "image_grad": 0,
+      "loss": 0
+    }
+  }
+}

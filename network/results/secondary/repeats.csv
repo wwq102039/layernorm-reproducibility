@@ -1,0 +1,9 @@
+setting,image,arm,runs,logits,loss,image_grad,score_hash,decisions,changed_from_clean,max_vs_first
+default,23,clean,20,1,1,1,1,1,0,0.0
+default,23,first,20,1,1,2,2,1,20,1.7125317929456998e-05
+default,36,clean,20,1,1,1,1,1,0,0.0
+default,36,first,20,1,1,1,1,1,20,0.0
+deterministic,23,clean,20,1,1,1,1,1,0,0.0
+deterministic,23,first,20,1,1,1,1,1,20,0.0
+deterministic,36,clean,20,1,1,1,1,1,0,0.0
+deterministic,36,first,20,1,1,1,1,1,20,0.0

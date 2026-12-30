@@ -5,10 +5,10 @@ title: "LayerNorm backward diagnostics and reproducibility materials"
 authors:
   - name: "wwq102039"
     website: "https://github.com/wwq102039"
-version: "1.0.0"
-date-released: 2026-12-24
+version: "1.1.0"
+date-released: 2026-12-30
 repository-code: "https://github.com/wwq102039/layernorm-reproducibility"
-url: "https://github.com/wwq102039/layernorm-reproducibility/releases/tag/v1.0.0"
+url: "https://github.com/wwq102039/layernorm-reproducibility/releases/tag/v1.1.0"
 license:
   - MIT
   - CC-BY-4.0

@@ -10,7 +10,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
-MODULES = ("early", "holdout", "patch", "cross_gpu")
+MODULES = ("early", "holdout", "patch", "cross_gpu", "graphdata", "network", "case", "training")
 
 
 def require(ok, reason):

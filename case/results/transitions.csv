@@ -1,0 +1,86 @@
+model,image,dtype,arm,target,joint_alarm,joint_abstain,adaptive_alarm,adaptive_abstain,reason
+ViT,0,fp16,last,24,11 24,,24,,other_alarm
+ViT,3,fp16,last,24,13 24,,24,,other_alarm
+ViT,4,fp16,last,24,17 24,,24,,other_alarm
+ViT,5,fp16,clean,-1,23,,,,other_alarm
+ViT,5,fp16,first,0,0 23,,0,,other_alarm
+ViT,5,fp16,middle,12,12 23,,12,,other_alarm
+ViT,5,fp16,last,24,23 24,,24,,other_alarm
+ViT,5,fp16,rotate,6,6 23,,6,,other_alarm
+ViT,7,fp16,last,24,18 24,,24,,other_alarm
+ViT,13,bf16,last,24,,24,24,,target_abstain
+ViT,17,fp16,rotate,19,12 19,,19,,other_alarm
+ViT,19,bf16,last,24,,24,24,,target_abstain
+ViT,20,fp16,rotate,22,8 22,,22,,other_alarm
+ViT,25,fp16,clean,-1,24,,,,other_alarm
+ViT,25,fp16,first,0,0 24,,0,,other_alarm
+ViT,25,fp16,middle,12,12 24,,12,,other_alarm
+ViT,25,fp16,rotate,4,4 24,,4,,other_alarm
+ViT,27,fp16,clean,-1,8,,,,other_alarm
+ViT,27,fp16,first,0,0 8,,0,,other_alarm
+ViT,27,fp16,rotate,6,6 8,,6,,other_alarm
+ViT,28,fp16,clean,-1,,23,,,other_abstain
+ViT,28,fp16,first,0,0,23,0,,other_abstain
+ViT,28,fp16,middle,12,12,23,12,,other_abstain
+ViT,28,fp16,last,24,24,23,24,,other_abstain
+ViT,28,fp16,rotate,7,7,23,7,,other_abstain
+ViT,33,fp16,last,24,12 24,,24,,other_alarm
+ViT,34,fp16,clean,-1,1,,,,other_alarm
+ViT,34,fp16,first,0,0 1,,0,,other_alarm
+ViT,35,fp16,clean,-1,18,,,,other_alarm
+ViT,35,fp16,first,0,0 18,,0,,other_alarm
+ViT,35,fp16,middle,12,12 18,,12,,other_alarm
+ViT,35,fp16,rotate,15,6 15 18,,15,,other_alarm
+ViT,37,fp16,rotate,17,5 17,,17,,other_alarm
+ViT,40,fp16,last,24,19 24,,24,,other_alarm
+ViT,43,fp16,last,24,,24,24,,target_abstain
+ViT,43,fp16,rotate,23,23,24,23,,other_abstain
+ViT,43,bf16,clean,-1,,23,,,other_abstain
+ViT,43,bf16,first,0,0,23,0,,other_abstain
+ViT,43,bf16,middle,12,12,23,12,,other_abstain
+ViT,43,bf16,last,24,24,23,24,,other_abstain
+ViT,44,fp16,clean,-1,13,23,,,both
+ViT,44,fp16,first,0,0 13,23,0,,both
+ViT,44,fp16,middle,12,12 13,23,12,,both
+ViT,44,fp16,last,24,24,23,24,,other_abstain
+ViT,44,fp16,rotate,1,1 13,23,1,,both
+ViT,47,fp16,clean,-1,18,,,,other_alarm
+ViT,47,fp16,first,0,0 18,,0,,other_alarm
+ViT,47,fp16,middle,12,12 18,,12,,other_alarm
+ViT,47,fp16,rotate,4,4 18,,4,,other_alarm
+ViT,48,fp16,clean,-1,6,,,,other_alarm
+ViT,48,fp16,first,0,0 6,,0,,other_alarm
+ViT,48,fp16,rotate,5,5 6,,5,,other_alarm
+ViT,49,fp16,clean,-1,15 18,,,,other_alarm
+ViT,49,fp16,first,0,0 15 18,,0,,other_alarm
+ViT,49,fp16,middle,12,12 15 18,,12,,other_alarm
+ViT,49,fp16,rotate,6,6 15 18,,6,,other_alarm
+ConvNeXt,1,fp16,clean,-1,11,,,,other_alarm
+ConvNeXt,1,fp16,first,0,0 11,,0,,other_alarm
+ConvNeXt,1,fp16,rotate,2,2 11,,2,,other_alarm
+ConvNeXt,4,bf16,last,22,,22,22,,target_abstain
+ConvNeXt,9,fp16,last,22,3 22,,22,,other_alarm
+ConvNeXt,10,bf16,last,22,17 22,,22,,other_alarm
+ConvNeXt,13,fp16,clean,-1,10,,,,other_alarm
+ConvNeXt,13,fp16,first,0,0 10,,0,,other_alarm
+ConvNeXt,15,fp16,last,22,0 22,,22,,other_alarm
+ConvNeXt,18,bf16,middle,11,5 11,,11,,other_alarm
+ConvNeXt,20,fp16,clean,-1,0,,,,other_alarm
+ConvNeXt,29,fp16,clean,-1,22,,,,other_alarm
+ConvNeXt,29,fp16,first,0,0 22,,0,,other_alarm
+ConvNeXt,29,fp16,middle,11,11 22,,11,,other_alarm
+ConvNeXt,29,fp16,rotate,10,10 22,,10,,other_alarm
+ConvNeXt,34,fp16,clean,-1,,22,,,other_abstain
+ConvNeXt,34,fp16,first,0,0,22,0,,other_abstain
+ConvNeXt,34,fp16,middle,11,11,22,11,,other_abstain
+ConvNeXt,34,fp16,rotate,16,16,22,16,,other_abstain
+ConvNeXt,35,fp16,clean,-1,7,,,,other_alarm
+ConvNeXt,35,fp16,first,0,0 7,,0,,other_alarm
+ConvNeXt,35,fp16,last,22,15 22,,22,,other_alarm
+ConvNeXt,36,fp16,clean,-1,3,,,,other_alarm
+ConvNeXt,36,fp16,first,0,0 3,,0,,other_alarm
+ConvNeXt,36,bf16,clean,-1,15,,,,other_alarm
+ConvNeXt,36,bf16,first,0,0 15,,0,,other_alarm
+ConvNeXt,36,bf16,middle,11,11 15,,11,,other_alarm
+ConvNeXt,43,fp16,middle,11,9 11,,11,,other_alarm
+ConvNeXt,44,fp16,last,22,19 22,,22,,other_alarm

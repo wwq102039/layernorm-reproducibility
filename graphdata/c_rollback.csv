@@ -1,0 +1,7 @@
+method,clean,single,dual
+tolerance,80,774,193
+dx,56,1346,484
+joint,74,1782,845
+adaptive,77,1851,891
+conflict,78,1875,915
+pair,80,1920,960

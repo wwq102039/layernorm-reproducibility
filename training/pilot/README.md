@@ -1,0 +1,9 @@
+# Earlier DeiT-Tiny pilots
+
+The data below are **excluded** from the eight paired orders in section 7. They share training images with that experiment and use a different budget. Count neither the four timing replicas nor the same-version check as new independent comparisons.
+
+- [Short run](short/steps.csv) used a batch size of 16, 30 AdamW updates, all 25 LayerNorm modules on one version and a shared classification head. The first six steps were timing warm-up, but all 30 changed the weights. The three A/B orders are 901–903. A is the parent, B the fix. The extra A/A control for 901 has no test logits. See [configuration](short/manifest.json), [outcomes](short/final.json), [scores and orders](short/outputs.npz) and [official test row IDs](short/test_ids.csv). Rows are zero-based. For each order, `seed901_a` and `seed901_b` illustrate the two arrays of 2,000 × 10 final logits. In `order9010` the last digit is the control flag. Rows of these 30 × 16 arrays index the same 1,280 training images as the later experiment.
+- [Timing repeat](timing/timings.csv) used 132 steps of 16 images at seed 904. Arms 0 and 1 are parent replicas, 2 and 3 are fixed replicas. The first 12 steps warm up all paths. Each of the next five blocks runs all 24 possible permutations of the four replicas. Positions record order within step. Durations are synchronized nanoseconds. Before and peak values are PyTorch bytes and include other live allocations. See [configuration](timing/manifest.json) and [training row indices](timing/order.npy). No test set was evaluated here.
+- The manifests retain hashes from the original runs. The full original workspaces are not bundled. The test indices are included for matching these pilot predictions to the full test set without redistributing any images.
+
+早期 30 步试验和 132 步计时复测仅供参考，不纳入正式训练的均值与区间。两种版本的角色与第 7 节的分支记号不同。

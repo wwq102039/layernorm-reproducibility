@@ -1,0 +1,140 @@
+{
+  "plan": "c7c1f64fc3bc82186375c9099b4f339b9bc0c5b6d1df78d7be79cd2d649ceea3",
+  "prior": {
+    "Swin_样本_01": "b9dab3c843a94dafe4116b8118757aec8f48829057d3486e7dcc257e79d1190d",
+    "MaxViT_样本_01": "2e88c7e46b5a648cb6764f135f21aadcf82531a6be88e9acf47574c37823b765",
+    "SwinV2_留出样本_01": "ae862be46f215710e13332738e1c93cf9cd7695999a09bc3824b0e585e84bcd2",
+    "SwinV2_双因素样本_01": "d3bb03ffa2cbd74bf902678033067367bc3c1a3dc5bb97fd698f133df7bb487e",
+    "v17_图像_01": "b4e9a7ac7f1fa518879d56334796065b2aa1d23c7e61e5754762cec37a173311",
+    "v14_图像_01": "cbb061bd5aaece418e203de55327d0895dab57f65b740ae4e3dec4eeffa751f3",
+    "v18_图像_01": "54ede994696c86ff7bbf961d9fe7d3c7c7df037198e61573779bc35c505f65d4",
+    "v20_图像_01": "500713ee033073a87306113b4b30d871c953266178565e00a7b55ac447efacaf"
+  },
+  "prior_count": 588,
+  "weights": {
+    "ViT": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+    "ConvNeXt": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+  },
+  "inventory": 3925,
+  "sources": [
+    "https://download.pytorch.org/models/vit_b_16-c867db91.pth",
+    "https://download.pytorch.org/models/convnext_tiny-983f1562.pth"
+  ],
+  "transforms": [
+    "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)",
+    "ImageClassification(\n    crop_size=[224]\n    resize_size=[236]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)"
+  ],
+  "archive": "569b4497c98db6dd29f335d1f109cf315fe127053cedf69010d047f0188e158c",
+  "skipped_keys": [
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha",
+      "tensor"
+    ],
+    [
+      "path",
+      "file_sha",
+      "rgb_sha"
+    ]
+  ],
+  "torch": "2.9.1+cu128",
+  "torchvision": "0.24.1+cu128",
+  "code": "4a0f451b6b3a976db2f67071d3927a25cdc910ade3c9000ac4e5200d4cc7f488",
+  "design": "a179d62d9d0eba4e3cb81d1627a06ec540bafde45886d8bd165529747728ce98",
+  "dependencies": {
+    "v14_design.py": "fc79aa3ea57e00b2ad8c2023428523a8d04a87b81eb6481f1e0910ba16b91e63",
+    "v18_design.py": "d2cb3d54937935806878e8933d3d0a16f5fb7cd0052010134b124c0ddfb9254e",
+    "v20_design.py": "a179d62d9d0eba4e3cb81d1627a06ec540bafde45886d8bd165529747728ce98",
+    "v20_collect.py": "269ff5b91ec919b442fb51344b9e25789254820a72ac49bb0396699c782c449a",
+    "maxvit_blind_report.py": "589815d23589ed5328e497ff5862f741d9d016424976ed6345034691ac394772",
+    "opbench/engine.py": "3675804e8a586b0a4d0633631f7b7fee1529c7ff9299c4e4abd5e1cb9d52a7fb",
+    "opbench/storage.py": "dacc9b80e5aaed195fc0be74e6a0f8be26d1f4b4f5192a093d22f84f8e1cb450"
+  },
+  "prefix": "v25/D/122929/",
+  "images": 100,
+  "seed": 122929,
+  "model_counts": {
+    "ViT": 50,
+    "ConvNeXt": 50
+  },
+  "frozen": "2026-12-29T22:42:38.928121+08:00",
+  "skipped_member_digests": [
+    "00733ea88d10c823bc7aa908294e5fa5ab8a0176f7f971848cec221a61f4d20c",
+    "00dbae2b41a90bb7b0ade4998fbc7549cbd998b993db0e5423e185e94ea4437f",
+    "0302eb0c04900a3e15ec983ec93df7e549cfcd70d2889132e0d5c05dc882f166",
+    "01be3a3e68780603ffcc5e6635dbbe97a10493018a4ace374b11f9914682b0df",
+    "022dd3fed7b6997cb13ce4ff3280a920a349fe995c81effaf93f1b542d49124d",
+    "04e9fec912ade251ac2f93ce201eeaac3ad5109024e421b34f79755712ebcac5",
+    "0675c2300cfa5274614e9098653035ca79c9ab975c24281b70a932dc6d0437b1",
+    "06d191d18af222a213c4e9e07cbbcb0c55b27fe00f47e79c7085b18755541618",
+    "016c3f8852ff14590493815199ea9ad9c4127cc9794614b336b7a4a8129d071e",
+    "09737d655a8922eb4d89b3181d7ba558bdb6323299cdffb08956a0095a35091b",
+    "07ff3c0ff1fb98c3fd8ec2ab1ae5c41b4c349efde34b98f095183a7cf451028f",
+    "045be0d0034df3ded79b744def75d85aab13497ef24665bb8056ef5175ef65bf",
+    "050d91ec3139b5bef96d4576fa870826fc85d57504937f518ce9ce79a5d741ad"
+  ]
+}

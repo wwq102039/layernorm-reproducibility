@@ -1,0 +1,15 @@
+model,method,n,extra,miss
+ViT,dx,8000,0,156
+ViT,joint,8000,0,61
+ViT,probe,8000,0,30
+ViT,two,8000,8000,20
+ViT,tie_probe,8000,25,36
+ViT,gated_sum,8000,160,26
+ViT,gate,8000,160,21
+ConvNeXt,dx,7360,0,43
+ConvNeXt,joint,7360,0,27
+ConvNeXt,probe,7360,0,42
+ConvNeXt,two,7360,7360,25
+ConvNeXt,tie_probe,7360,4,25
+ConvNeXt,gated_sum,7360,52,14
+ConvNeXt,gate,7360,52,11

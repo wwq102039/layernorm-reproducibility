@@ -1,0 +1,8 @@
+method,runs,layers,clean,clean_pass,clean_false_alarm,clean_abstain,rollback,located,located_and_exact,target_not_flagged,non_target_alarm,rollback_abstain,paired,both_formats_located,additional_calls
+tolerance,1000,24000,200,200,0,0,800,355,,445,0,0,400,100,0
+dx,1000,24000,200,149,26,31,800,606,605,24,88,126,400,256,0
+joint,1000,24000,200,175,20,7,800,709,707,5,68,28,400,316,0
+tie_probe,1000,24000,200,178,20,2,800,725,723,1,68,7,400,326,35
+adaptive,1000,24000,200,194,4,2,800,775,774,1,18,7,400,375,353
+conflict,1000,24000,200,196,2,2,800,788,788,1,5,7,400,388,394
+pair,1000,24000,200,200,0,0,800,800,800,0,0,0,400,400,0

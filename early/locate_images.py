@@ -9,8 +9,8 @@ import tarfile
 
 
 ARCHIVE = "569b4497c98db6dd29f335d1f109cf315fe127053cedf69010d047f0188e158c"
-PREFIX = {"A": "v17/122217/", "B": "v18/122218/", "C": "v20/122220/"}
-EXPECTED = {"A": 80, "B": 80, "C": 40}
+PREFIX = {"A": "v17/122217/", "B": "v18/122218/", "C": "v20/122220/", "D": "v25/D/122929/"}
+EXPECTED = {"A": 80, "B": 80, "C": 40, "D": 100}
 
 
 def digest(stream):
@@ -23,6 +23,9 @@ def digest(stream):
 def locate(path):
     with Path(__file__).with_name("panels.csv").open(encoding="ascii", newline="") as f:
         rows = list(csv.DictReader(f))
+    panel_d = Path(__file__).resolve().parents[1] / "network/data/sample/images.csv"
+    with panel_d.open(encoding="ascii", newline="") as f:
+        rows.extend(csv.DictReader(f))
     pending = {(r["panel"], r["member_digest"]): r for r in rows}
     if len(pending) != len(rows) or Counter(r["panel"] for r in rows) != EXPECTED:
         raise ValueError("Unexpected panel manifest")
@@ -65,7 +68,7 @@ def main():
         writer.writerows(matches)
     else:
         counts = Counter(m[0] for m in matches)
-        print(f"PASS: {len(matches)} matched images. A={counts['A']} B={counts['B']} C={counts['C']}")
+        print(f"PASS: {len(matches)} matched images. A={counts['A']} B={counts['B']} C={counts['C']} D={counts['D']}")
 
 
 if __name__ == "__main__":

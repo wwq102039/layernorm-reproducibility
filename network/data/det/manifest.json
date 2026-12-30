@@ -1,0 +1,40 @@
+{
+  "env": {
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "cudart": "cudart64_12.dll",
+    "runtime": 12080,
+    "driver": "610.91",
+    "torch_build": "5811a8d7da873dd699ff6687092c225caffcf1bb",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "sm": [
+      8,
+      9
+    ],
+    "python": "3.10.19",
+    "numpy": "2.2.6",
+    "tf32": false,
+    "threads": 1,
+    "seed": 122929,
+    "triton": "3.5.1",
+    "torchvision": "0.24.1+cu128"
+  },
+  "source": "85990c007f6cef9cc8bbb098fe72e19019bb065565e2dabe31c580bdc1bee654",
+  "protocol": "0c2b7b8763b7bcd40142e2a59e7873362cc49286992dfe940d5851bb2521a913",
+  "sample": "d3571479918c877a756e227ab43b885d399e2d47d13fc635a42eae5f7caecd8d",
+  "script": "cf59066be01de9f87f1538368bd60a9899f8c8d4d85526b25392d08410702fe7",
+  "model_weights": {
+    "ViT": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+    "ConvNeXt": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+  },
+  "fix": "0c9e8ad05627b9edb2d4d221c0d5c9387f7ea684",
+  "start": "2026-12-30T00:01:22+08:00",
+  "setting": "deterministic",
+  "plan_repeat": "2f4aca3f8af2cbe7eee01a74883d63f5ab3f8a340c28616fa8e8bed4bbed449e",
+  "script_repeat": "fd28f84c91eb8e09651c43b8b9febfffa3b22f8dca32d31ac41d8bbf342b7e5c",
+  "cublas": ":4096:8",
+  "algo": true,
+  "finished": "2026-12-30T00:02:13+08:00",
+  "runs": 80,
+  "sites": 2000
+}

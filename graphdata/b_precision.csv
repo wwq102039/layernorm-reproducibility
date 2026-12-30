@@ -1,0 +1,5 @@
+model,dtype,n,single_miss,adaptive_miss,trigger,recovered,lost
+ViT,float16,4000,41,16,105,26,1
+ViT,bfloat16,4000,20,5,55,15,0
+ConvNeXt,float16,3680,25,11,43,16,2
+ConvNeXt,bfloat16,3680,2,0,9,2,0
